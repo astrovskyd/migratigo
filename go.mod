@@ -1,4 +1,4 @@
-module github.com/GeekchanskiY/migratigo
+module github.com/astrovskyd/migratigo
 
 go 1.24.0
 

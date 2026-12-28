@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/GeekchanskiY/migratigo/pkg/migratigo"
-	"github.com/GeekchanskiY/migratigo/pkg/migration"
+	"github.com/astrovskyd/migratigo/pkg/migratigo"
+	"github.com/astrovskyd/migratigo/pkg/migration"
 	"github.com/stretchr/testify/assert"
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/modules/postgres"

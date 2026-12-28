@@ -7,10 +7,10 @@ Migratigo is yet another lightweight migration tool.
 Installation:
 
 ```shell
-go get github.com/GeekchanskiY/migratigo
+go get github.com/astrovskyd/migratigo
 ```
 
 To install additional cli utilities
 ```shell
-go install github.com/GeekchanskiY/migratigo/cmd/migratigo
+go install github.com/astrovskyd/migratigo/cmd/migratigo
 ```
